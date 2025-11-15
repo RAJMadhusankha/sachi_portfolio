@@ -3,7 +3,9 @@ export const educationData = [
   {
     institution: "University of Kelaniya",
     degree:
-      "B.A. (Hons) in Mass Communication – Specializing in Public Relations & Media",
+      "BA(Hons)public relations and media management ",
+
+      
     duration: "2022 – Present",
     details: [
       "Focused coursework in Public Relations, Media Management, Event Coordination and Communication Theory.",
@@ -12,12 +14,12 @@ export const educationData = [
     ],
   },
   {
-    institution: "School / College Name",
+    institution: "School / k/kandy Ananda college",
     degree: "GCE Advanced Level (A/L) – Arts / Media Stream",
     duration: "2018 – 2021",
     details: [
       "Media-related subjects (update with your exact subject mix and grades).",
-      "Active member of the Media Circle, Debating Society and other communication clubs.",
+      "Active member of the Media Circle and other communication clubs.",
     ],
   },
 ];

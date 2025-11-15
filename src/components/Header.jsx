@@ -7,10 +7,10 @@ const Header = () => {
   return (
     <header className="site-header">
       <div className="logo-block">
-        <div className="logo-circle">PR</div>
+        <div className="logo-circle">SK</div>
         <div className="logo-text">
-          <h1>Your Name</h1>
-          <p>Public Relations & Media Management</p>
+          <h1>H.M.G.S.K. Senevirathna</h1>
+          <p>Undergraduate Public Relations & Media Management</p>
         </div>
       </div>
 
@@ -24,6 +24,7 @@ const Header = () => {
           target="_blank"
           rel="noopener noreferrer"
           className="nav-resume"
+          
         >
           Resume
         </a>

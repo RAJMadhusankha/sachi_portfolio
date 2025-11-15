@@ -8,7 +8,8 @@ import { projects } from "./data/projects.js";
 import SocialIcons from "./components/SocialIcons.jsx";
 import Contact from "./components/Contact.jsx";
 
-
+// ⭐ Add your profile image
+import profilePhoto from "./assets/pic.png";
 
 function App() {
   return (
@@ -19,15 +20,19 @@ function App() {
         {/* HERO SECTION */}
         <section id="home" className="hero-section">
           <div className="hero-inner">
+
+            {/* LEFT SIDE TEXT */}
             <div className="hero-text">
               <p className="hero-tag">Public Relations • Media • Events</p>
+
               <h1 className="hero-title">
-                I help people, brands and ideas communicate clearly.
+                H.M.G.S.K. Senevirathna
               </h1>
+
               <p className="hero-subtitle">
-                Public Relations and Media Management undergraduate with hands-on
-                experience in event promotion, media coordination and CSR
-                communication.
+                I am a fourth-year undergraduate student at the University of Kelaniya, 
+                studying Public Relations and Media Management in the 
+                Department of Mass Communication.
               </p>
 
               <div className="hero-buttons">
@@ -40,17 +45,17 @@ function App() {
               </div>
             </div>
 
-            <div className="hero-side">
-              <div className="hero-card">
-                <h3>Focus Areas</h3>
-                <ul>
-                  <li>Event publicity & media campaigns</li>
-                  <li>Stakeholder & guest coordination</li>
-                  <li>CSR & community communication</li>
-                  <li>Scripts, concepts & content</li>
-                </ul>
+            {/* RIGHT SIDE — PROFILE IMAGE */}
+            <div className="hero-photo-wrapper">
+              <div className="hero-photo-card">
+                <img
+                  src={profilePhoto}
+                  alt="Profile"
+                  className="hero-photo"
+                />
               </div>
             </div>
+
           </div>
         </section>
 
@@ -77,6 +82,32 @@ function App() {
             ))}
           </div>
         </section>
+        
+
+
+                {/* WORK EXPERIENCE SECTION */}
+        <section id="experience" className="experience-section">
+          <h2>Work Experience / Internship</h2>
+
+          <div className="experience-card">
+            <h3>Sri Lanka Press Institute</h3>
+            <span className="exp-duration">Internship • 2025 (Present)</span>
+
+            <p className="exp-description">
+              I am currently working as an intern at the Sri Lanka Press Institute,
+              gaining practical experience in media operations, journalism workflow,
+              communication processes, and public relations support activities.
+            </p>
+
+            <ul className="exp-responsibilities">
+              <li>Assisting with editorial and media coordination tasks</li>
+              <li>Supporting PR and communication activities</li>
+              <li>Participating in newsroom processes and event coverage</li>
+              <li>Working closely with senior media professionals</li>
+            </ul>
+          </div>
+        </section>
+
 
         {/* SKILLS SECTION */}
         <section id="skills" className="skills-section">
@@ -99,6 +130,7 @@ function App() {
             </div>
           </div>
         </section>
+        
 
         {/* PROJECTS SECTION */}
         <section id="projects" className="projects-section">
@@ -115,8 +147,9 @@ function App() {
           </div>
         </section>
       </main>
-       
-       <Contact />
+
+      <Contact />
+
       <footer className="footer-theme">
         <p>
           © 2025 Your Name. All rights reserved. | Contact:
